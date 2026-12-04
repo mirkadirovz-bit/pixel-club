@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Пиксель — учебный IT-клуб</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="shell top">
+    <a class="brand" href="#home">■ Пиксель</a>
+    <nav aria-label="Главная навигация">
+      <a href="#tracks">Направления</a>
+      <a href="#start">Как начать</a>
+    </nav>
+  </header>
+  <main class="shell" id="home">
+    <section class="hero" aria-labelledby="title">
+      <div>
+        <p class="eyebrow">Учебный IT-клуб</p>
+        <h1 id="title">От идеи до первого сайта</h1>
+        <p>В «Пикселе» мы учимся создавать веб-страницы, работать с Git и публиковать свои проекты.</p>
+        <a class="button" href="#tracks">Выбрать направление</a>
+      </div>
+      <img src="club.png" width="840" height="540" alt="Иллюстрация редактора кода и окна веб-страницы">
+    </section>
+    <section id="tracks" aria-labelledby="tracks-title">
+      <h2 id="tracks-title">Направления</h2>
+      <div class="cards">
+        <article><h3>Вёрстка</h3><p>Создай страницу с HTML, оформи её с CSS и проверь на телефоне.</p></article>
+        <article><h3>JavaScript</h3><p>Добавь реакцию на нажатие кнопки и научись обновлять содержимое страницы.</p></article>
+        <article><h3>Публикация</h3><p>Загрузи проект в GitHub и настрой автоматическое обновление сайта.</p></article>
+      </div>
+    </section>
+    <section class="practice" id="start" aria-labelledby="start-title">
+      <div>
+        <h2 id="start-title">Первая практика</h2>
+        <p>Выбери тему и получи небольшое задание для своего первого занятия.</p>
+      </div>
+      <div>
+        <label for="track">Тема задания</label>
+        <select id="track">
+          <option value="layout">Вёрстка</option>
+          <option value="javascript">JavaScript</option>
+          <option value="deploy">Публикация</option>
+        </select>
+        <p id="suggestion" aria-live="polite">Сверстай визитку с заголовком, фотографией и ссылкой.</p>
+      </div>
+    </section>
+  </main>
+  <footer class="shell">«Пиксель» · Учебный веб-проект</footer>
+</body>
+</html>
